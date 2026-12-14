@@ -1,14 +1,14 @@
 {
-  "name": "OrderRestro",
-  "short_name": "OrderRestro",
-  "description": "Offline-first restaurant management system — POS, tables, kitchen display, menu, inventory.",
+  "name": "Atwal Dhaba",
+  "short_name": "Atwal Dhaba",
+  "description": "Atwal Dhaba, Una: restaurant menu, ordering and staff screens.",
   "start_url": "/",
   "scope": "/",
   "display": "standalone",
   "display_override": ["window-controls-overlay", "standalone"],
   "orientation": "any",
   "background_color": "#0f0f11",
-  "theme_color": "#6D4AFF",
+  "theme_color": "#0f6b54",
   "lang": "en",
   "categories": ["business", "food", "productivity"],
   "icons": [
