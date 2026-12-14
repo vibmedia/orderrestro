@@ -549,7 +549,8 @@ export default function PublicMenuPage({
 
   return (
     <div lang={LOCALE_TAGS[locale]} className="relative min-h-screen bg-background pb-24">
-      <header className="border-b border-border px-5 py-6 text-center">
+      {/* px-24 on phones keeps a long restaurant name clear of the language button, on both sides so it stays centred */}
+      <header className="border-b border-border px-24 py-6 text-center sm:px-5">
         <div className="absolute right-4 top-4">
           <LanguageSwitcher compact />
         </div>
