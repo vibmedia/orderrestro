@@ -84,7 +84,7 @@ export function ProductGrid({
             value={activeCategoryId ?? "all"}
             onValueChange={(v) => setActiveCategoryId(!v || v === "all" ? undefined : v)}
           >
-            <SelectTrigger aria-label={t("Category")} className="h-11 w-full sm:w-56">
+            <SelectTrigger aria-label={t("Category")} className="w-full data-[size=default]:h-11 sm:w-56">
               <SelectValue>
                 {(value: string | null) => {
                   const c = categories.find((x) => x.id === value);

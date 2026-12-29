@@ -618,7 +618,7 @@ function PosPageInner() {
           href="/customer-display"
           target="_blank"
           rel="noreferrer"
-          className="inline-flex shrink-0 items-center gap-1.5 rounded-lg border border-border px-3 py-1.5 text-xs font-medium text-muted-foreground transition-colors hover:bg-secondary hover:text-foreground"
+          className="inline-flex min-h-10 shrink-0 items-center gap-1.5 rounded-lg border border-border px-3 py-1.5 text-xs font-medium text-muted-foreground transition-colors hover:bg-secondary hover:text-foreground"
           title={translate("Opens the customer-facing screen in a new window — drag it to the second monitor")}
         >
           <MonitorSmartphone className="h-3.5 w-3.5" />

@@ -18,7 +18,7 @@ export function LanguageSwitcher({ compact = false }: { compact?: boolean }) {
     <Select value={locale} onValueChange={(v) => v && setLocale(v as Locale)}>
       <SelectTrigger
         aria-label={t("common.language")}
-        className={compact ? "h-8 w-auto gap-1.5 px-2 text-xs" : undefined}
+        className={compact ? "w-auto gap-1.5 px-2 text-xs data-[size=default]:h-10 sm:data-[size=default]:h-8" : undefined}
       >
         {compact && <Languages className="h-3.5 w-3.5" />}
         <SelectValue>{compact ? locale.toUpperCase() : LOCALE_LABELS[locale]}</SelectValue>

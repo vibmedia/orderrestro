@@ -64,7 +64,7 @@ function AddWaitlistDialog({ branchId }: { branchId: string | null }) {
 
   return (
     <Dialog open={open} onOpenChange={setOpen}>
-      <DialogTrigger render={<Button size="sm" variant="outline">{t("Add to waitlist")}</Button>} />
+      <DialogTrigger render={<Button size="sm" variant="outline" className="h-10 sm:h-7">{t("Add to waitlist")}</Button>} />
       <DialogContent className="sm:max-w-sm">
         <form onSubmit={onSubmit} className="flex flex-col gap-4">
           <DialogHeader>

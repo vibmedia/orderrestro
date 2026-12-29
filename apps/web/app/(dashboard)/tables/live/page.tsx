@@ -106,7 +106,7 @@ export default function LiveTablesPage() {
           </div>
 
           <Card className="grid grid-cols-2 gap-3 p-4 sm:grid-cols-3">
-            <div className="col-span-2 flex flex-col gap-1.5 sm:col-span-1"><Label htmlFor="t-search">{translate("Search")}</Label><Input id="t-search" type="search" value={q} onChange={(e) => setQ(e.target.value)} placeholder={translate("Table number or name")} /></div>
+            <div className="col-span-2 flex flex-col gap-1.5 sm:col-span-1"><Label htmlFor="t-search">{translate("Search")}</Label><Input id="t-search" type="search" className="h-11 sm:h-8" value={q} onChange={(e) => setQ(e.target.value)} placeholder={translate("Table number or name")} /></div>
             <div className="flex flex-col gap-1.5"><Label htmlFor="t-floor">{translate("Floor")}</Label><select id="t-floor" className={selectClass} value={floor} onChange={(e) => setFloor(e.target.value)}><option value="">{translate("All floors")}</option>{floors.map((f) => <option key={f}>{f}</option>)}</select></div>
             <div className="flex flex-col gap-1.5"><Label htmlFor="t-sort">{translate("Sort by")}</Label><select id="t-sort" className={selectClass} value={sort} onChange={(e) => setSort(e.target.value as typeof sort)}><option value="state">{translate("Needs me first")}</option><option value="number">{translate("Table number")}</option><option value="activity">{translate("Latest activity")}</option><option value="bill">{translate("Biggest bill")}</option></select></div>
           </Card>
